@@ -2,7 +2,7 @@
 
 Gemini 4 Carbon 是谷歌目前最强的模型。10 月 28 日发布时先只给了一批网络安全防御者，走的是 Fairwind 计划；11 月 10 日才正式对所有付费开发者和企业开放。它的定位和 Argon 不一样：Argon 覆盖大多数软件工程和知识工作，Carbon 专门啃那些要榨干模型智力的活——多步编码调试、跨子系统根因定位、开放式科研。
 
-`generativelanguage.googleapis.com` 在国内直连不通，这个仓库说的是怎么通过 Token173（https://token173.net）的国内入口调 `gemini-4-carbon`，Gemini 原生协议和 OpenAI 兼容协议都能走。
+`generativelanguage.googleapis.com` 在国内直连不通，这个仓库说的是怎么通过 Token173（<https://token173.net>）的国内入口调 `gemini-4-carbon`，Gemini 原生协议和 OpenAI 兼容协议都能走。
 
 ## Carbon 和 Argon 怎么选
 
@@ -143,8 +143,8 @@ Carbon 只对部分分组开放，看令牌绑定的分组。站点上它在 `Ai
 
 ## 相关
 
-- 官方发布说明：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/
-- 文档站：https://docs.token173.net
+- 官方发布说明：<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/>
+- 文档站：<https://docs.token173.net>
 - Gemini 全系接入：[gemini-api](https://github.com/Token173/gemini-api)
 - Gemini 3 Pro 单独一篇：[gemini-3-pro-proxy](https://github.com/Token173/gemini-3-pro-proxy)
 - Claude 前沿模型对照：[claude-fable-5.2](https://github.com/Token173/claude-fable-5.2)
