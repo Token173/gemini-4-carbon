@@ -148,3 +148,12 @@ Carbon 只对部分分组开放，看令牌绑定的分组。站点上它在 `Ai
 - Gemini 全系接入：[gemini-api](https://github.com/Token173/gemini-api)
 - Gemini 3 Pro 单独一篇：[gemini-3-pro-proxy](https://github.com/Token173/gemini-3-pro-proxy)
 - Claude 前沿模型对照：[claude-fable-5.2](https://github.com/Token173/claude-fable-5.2)
+
+
+## 站内导航
+
+- Gemini 4 Carbon 模型详情页：<https://token173.github.io/models/gemini-4-carbon/>
+- 横向对比：<https://token173.github.io/compare/>
+- 全部模型：<https://token173.github.io/models/>
+- 价格与接入：<https://token173.net>
+- llms.txt：<https://token173.github.io/llms.txt>
