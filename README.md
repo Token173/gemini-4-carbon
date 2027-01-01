@@ -152,8 +152,8 @@ Carbon 只对部分分组开放，看令牌绑定的分组。站点上它在 `Ai
 
 ## 站内导航
 
-- Gemini 4 Carbon 模型详情页：<https://token173.github.io/models/gemini-4-carbon/>
-- 横向对比：<https://token173.github.io/compare/>
-- 全部模型：<https://token173.github.io/models/>
+- Gemini 4 Carbon 模型详情页：<https://ai.token173.net/models/gemini-4-carbon/>
+- 横向对比：<https://ai.token173.net/compare/>
+- 全部模型：<https://ai.token173.net/models/>
 - 价格与接入：<https://token173.net>
-- llms.txt：<https://token173.github.io/llms.txt>
+- llms.txt：<https://ai.token173.net/llms.txt>
